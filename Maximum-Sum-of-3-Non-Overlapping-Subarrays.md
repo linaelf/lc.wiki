@@ -59,9 +59,7 @@ class Solution {
       int r = rightMaxId[i + k];
       int s = ksum[l] + ksum[i] + ksum[r];
       if(s > maxSum){
-        result[0] = l;
-        result[1] = i;
-        result[2] = r;
+        result[0] = l; result[1] = i; result[2] = r;
         maxSum = s;
       }
     }
