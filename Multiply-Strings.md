@@ -21,10 +21,7 @@ class Solution {
         
         StringBuilder sb = new StringBuilder();
         for(int i = 0; i < result.length; i++){
-            if(sb.length() == 0 && result[i] == 0){
-                continue;
-            }
-            
+            if(sb.length() == 0 && result[i] == 0) continue;
             sb.append(result[i]);
         }
         
