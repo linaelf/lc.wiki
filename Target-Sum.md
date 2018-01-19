@@ -18,7 +18,8 @@ class Solution {
             }
         }
         
-        return helper(nums, start + 1, S + nums[start]) + helper(nums, start + 1, S - nums[start]);
+        return helper(nums, start + 1, S + nums[start]) 
+             + helper(nums, start + 1, S - nums[start]);
     }
 }
 ```
