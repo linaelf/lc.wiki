@@ -24,9 +24,7 @@ class Solution {
                     int width = j - stack.peek() - 1;
                     maxArea = Math.max(maxArea, height * width);
                     j--;
-                }
-            }
-        }
+                }}}
         return maxArea;
     }
 }
