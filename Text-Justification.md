@@ -9,7 +9,8 @@ class Solution {
         for(int end = 0; end < words.length;){
             List<String> row = new ArrayList<>();
             int rowsize = 0;
-            while(end < words.length && rowsize + row.size() + words[end].length() <= maxWidth){
+            while(end < words.length && 
+            rowsize + row.size() + words[end].length() <= maxWidth){
                 rowsize += words[end].length();
                 row.add(words[end]);
                 end++;
