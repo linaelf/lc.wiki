@@ -1,5 +1,4 @@
 bars长度为n+2,左右两边各加一个guard 0，这样就不用check empty stack了。
-
 ```Java
 class Solution {
     public int maximalRectangle(char[][] matrix) {
@@ -30,7 +29,6 @@ class Solution {
                 }
             }
         }
-        
         return maxArea;
     }
 }
