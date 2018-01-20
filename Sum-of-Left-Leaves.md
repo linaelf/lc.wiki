@@ -9,7 +9,8 @@ class Solution {
         TreeNode current = root;
         while(current != null || !stack.isEmpty()){
             if(current != null){
-                if(current.left != null && current.left.left == null && current.left.right == null){
+                if(current.left != null && 
+                  current.left.left == null && current.left.right == null){
                     sum += current.left.val;
                 }
                 
