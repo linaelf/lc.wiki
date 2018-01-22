@@ -32,6 +32,7 @@ class WordFilter {
 }
 ```
 ### Trie tree, construct: O(n*k^2), filter: O(k), space: O(n*k)
+Trie存的是所有"prefix#suffix"的组合的前缀。
 ```Java
 class WordFilter {
 
